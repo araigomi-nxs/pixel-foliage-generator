@@ -66,7 +66,14 @@ The full explanation is in the **How it works** section at the bottom of the app
 
 ## Using it with Claude
 
-The [`skill/`](skill/) folder holds a Claude skill (`SKILL.md`) that explains this foliage system to Claude: the sprite format, ramps, layering and growth rules. With the skill added, Claude can design new sprites, write settings JSON, or port the generator into a game engine.
+The [`skill/`](skill/) folder holds a Claude skill that explains this foliage system to Claude. [`SKILL.md`](skill/SKILL.md) covers the sprite format, pixel rules, colour pipeline and a map of `index.html`. Four reference files go deeper:
+
+- [`references/settings.md`](skill/references/settings.md): every setting with its range and default, plus the species, leaf, flower, bark, scene and look presets
+- [`references/growth.md`](skill/references/growth.md): the branch graph, crown forms, skeleton, bends and trims, taper, foliage, roots and grass
+- [`references/rendering.md`](skill/references/rendering.md): projection, layers, the palette pipeline, light and shadows, outlines, bark textures and looks
+- [`references/tools.md`](skill/references/tools.md): the branch editor, colour bar, scissors, sprite editor, forest plot, vine crawler, downloads and 3D export, and storage
+
+With the skill added, Claude can design new sprites and leaf sets, write or check settings JSON, extend the tool, or port the generator into a game engine.
 
 ## Known limits
 
