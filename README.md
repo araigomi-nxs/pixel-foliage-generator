@@ -2,6 +2,8 @@
 
 **Make systems, not games.** A browser tool by Nexus that grows pixel-art shrubs and trees for 3D pixel-art games. Each plant is a branch graph covered in flat leaf sprites, and you can paint every sprite yourself.
 
+Artifact:https://claude.ai/artifact/LXNWGcUcaW4Vw7DcMzmyN5?sk=_kwld1B17iFIoLjw0_gUEQ
+
 ![The generator: branch editor, live plant, and settings](docs/images/hero.png)
 
 > Still a work in progress.
